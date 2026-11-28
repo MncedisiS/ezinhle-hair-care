@@ -1,23 +1,131 @@
-# Ezinhle Hair Care
+# Ezinhle Hair Care 🌿
 
-Website for Ezinhle Hair Care, a South African natural hair-care brand.
+**We Care, Naturally.**
 
-## Current Product
+The official website for Ezinhle Hair Care, a natural hair-care brand focused on providing quality hair-care products.
 
-- Shea Avo Butter — 125ml
+The website showcases the brand, introduces its products, highlights ingredients and benefits, and provides customers with convenient ways to connect and place orders.
 
-## Status
+🌐 **Live Website:** https://ezinhlehaircare.co.za
 
-Pre-launch website concept.
+## Project Overview
 
-## Tech
+Ezinhle Hair Care is a responsive business website developed to establish the brand's online presence and provide customers with an accessible platform to explore its products.
 
-- HTML
-- CSS
-- JavaScript
+The website features a clean, minimal design inspired by natural colours and the brand's identity.
 
-## Project Goals
+## Features
 
-- Present the Ezinhle Hair Care brand
-- Showcase the Shea Avo Butter product
-- Provide a foundation for future e-commerce functionality
+- Responsive website design for desktop and mobile devices.
+- Brand introduction and product presentation.
+- Product photography gallery.
+- Product ingredients and benefits sections.
+- Brand story section.
+- Social media integration.
+- Floating WhatsApp contact button for customer enquiries.
+- Mobile-friendly navigation.
+- Direct customer ordering and enquiry links.
+
+## Featured Product
+
+### Shea Avo Butter – 125 ml
+
+The website features Ezinhle Hair Care's Shea Avo Butter product.
+
+Customers can explore product photography, learn about the product and contact the business directly through WhatsApp or social media.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure and content |
+| CSS3 | Styling and responsive layouts |
+| JavaScript | Navigation and interactive functionality |
+| Git | Version control |
+| GitHub | Source code management |
+| Render | Static website hosting |
+| Truehost | Domain registration and DNS management |
+
+## Project Structure
+
+```text
+ezinhle-hair-care/
+│
+├── assets/
+│   ├── icons/
+│   └── images/
+│       ├── shea-avo-lifestyle.jpg
+│       ├── shea-avo-product.jpg
+│       └── shea-avo-texture.jpg
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+├── index.html
+├── .gitignore
+└── README.md
+```
+
+## Getting Started
+
+### Prerequisites
+
+You need:
+
+- A modern web browser.
+- Visual Studio Code or another code editor.
+- Git installed on your computer.
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/MncedesiS/ezinhle-hair-care.git
+```
+
+Navigate into the project directory:
+
+```bash
+cd ezinhle-hair-care
+```
+
+### Run Locally
+
+Open the project in Visual Studio Code:
+
+```bash
+code .
+```
+
+Open `index.html` in your browser or use the Live Server extension for local development.
+
+No build command or package installation is required.
+
+## Deployment
+
+The website is deployed using **Render Static Sites**.
+
+### Hosting Configuration
+
+| Configuration | Value |
+|---|---|
+| Hosting platform | Render |
+| Service type | Static Site |
+| Source repository | GitHub |
+| Production branch | `main` |
+| Build command | None |
+| Publish directory | `.` |
+| Auto-deployment | Enabled |
+
+### Deployment Workflow
+
+The project follows a feature-branch Git workflow:
+
+1. Create a feature branch.
+2. Implement and test changes locally.
+3. Commit changes using Git.
+4. Push the feature branch to GitHub.
+5. Create a Pull Request.
+6. Review
