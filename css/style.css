@@ -833,3 +833,304 @@ footer span {
   }
 }
 
+
+
+/* =====================================================
+   RESPONSIVE LAYOUT FIXES
+   Added to improve phone and small-tablet layouts while
+   preserving the existing desktop design.
+===================================================== */
+
+/* Prevent grid and image content from forcing page width. */
+img {
+  max-width: 100%;
+}
+
+@media (max-width: 800px) {
+
+  /* HERO: stack the copy and product image instead of
+     squeezing them into two narrow columns. */
+  .hero {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    padding: 68px 7vw 54px;
+  }
+
+  .hero-copy,
+  .hero-art {
+    min-width: 0;
+  }
+
+  h1 {
+    font-size: clamp(3.25rem, 11vw, 4.5rem);
+    line-height: .98;
+  }
+
+  .hero-text {
+    max-width: 100%;
+    margin: 22px 0;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .hero-art {
+    min-height: 0;
+    padding: 8px 0;
+  }
+
+  .hero-product-image {
+    width: min(360px, 86%);
+    max-height: 430px;
+  }
+
+  /* PRODUCT GALLERY: use readable cards on narrow screens. */
+  .product-gallery {
+    width: 100%;
+    max-width: 420px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 0 18px;
+  }
+
+  .product-photo,
+  .product-photo img {
+    min-width: 0;
+  }
+
+  .product-photo img {
+    height: 270px;
+    padding: 12px;
+  }
+
+  .product-order {
+    margin-bottom: 40px;
+    padding: 0 7vw;
+    text-align: center;
+  }
+
+  /* Reduce oversized desktop section spacing. */
+  .intro,
+  .benefits,
+  .ingredients,
+  .story,
+  .launch,
+  .connect {
+    padding: 76px 7vw;
+  }
+
+  h2 {
+    font-size: clamp(2.5rem, 7.5vw, 3.75rem);
+    line-height: 1;
+  }
+
+  .lead {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  /* PRODUCT FEATURES: avoid three cramped columns. */
+  .feature-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .feature-grid article {
+    min-width: 0;
+    padding: 22px 0;
+  }
+
+  .feature-grid h3 {
+    margin: 20px 0 8px;
+    font-size: 25px;
+  }
+
+  .product-status {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 42px;
+  }
+
+  .product-status div {
+    min-width: 0;
+    text-align: center;
+  }
+
+  .product-status strong {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+
+  .product-status span {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  /* BENEFITS: one column gives each benefit enough room. */
+  .benefits-header {
+    max-width: 100%;
+  }
+
+  .benefits h2 {
+    max-width: 100%;
+  }
+
+  .benefit-list {
+    width: 100%;
+    max-width: 620px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin: 42px auto 0;
+  }
+
+  .benefit-item {
+    min-width: 0;
+    gap: 16px;
+    padding: 20px 0;
+  }
+
+  .benefit-number {
+    flex: 0 0 28px;
+    min-width: 28px;
+  }
+
+  .benefit-item p {
+    min-width: 0;
+    font-size: 15px;
+  }
+
+  .hair-types {
+    margin-top: 34px;
+    padding-top: 24px;
+  }
+
+  /* INGREDIENTS: keep the existing two-card tablet layout,
+     but reduce internal padding so text has room. */
+  .ingredients-header {
+    margin-bottom: 40px;
+  }
+
+  .ingredient-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .ingredient-card {
+    min-width: 0;
+    min-height: 170px;
+    padding: 18px;
+  }
+
+  .ingredient-card span {
+    margin-bottom: 24px;
+  }
+
+  .ingredient-card h3 {
+    font-size: 20px;
+  }
+
+  .full-ingredients {
+    margin-top: 38px;
+  }
+
+  /* STORY: stack image and text. */
+  .story {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .story-image img {
+    width: min(280px, 76%);
+  }
+
+  .story-copy {
+    min-width: 0;
+  }
+
+  /* Social links should fit the phone width. */
+  .social-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .social-link {
+    width: min(100%, 340px);
+    min-width: 0;
+  }
+}
+
+@media (max-width: 520px) {
+
+  .hero {
+    padding: 54px 6vw 42px;
+    gap: 22px;
+  }
+
+  h1 {
+    font-size: clamp(3rem, 12.5vw, 3.7rem);
+  }
+
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .hero-actions .button {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .hero-art {
+    padding: 0;
+  }
+
+  .hero-product-image {
+    width: min(320px, 88%);
+    max-height: 360px;
+  }
+
+  .product-gallery {
+    max-width: 370px;
+    padding: 0 12px;
+  }
+
+  .product-photo img {
+    height: 245px;
+  }
+
+  .intro,
+  .benefits,
+  .ingredients,
+  .story,
+  .launch,
+  .connect {
+    padding: 64px 6vw;
+  }
+
+  .product-status {
+    gap: 8px;
+  }
+
+  .product-status strong {
+    font-size: 12px;
+  }
+
+  .ingredient-card {
+    padding: 16px;
+  }
+
+  .ingredient-card h3 {
+    font-size: 18px;
+  }
+
+  .ingredient-card p {
+    font-size: 12px;
+  }
+
+  .whatsapp-float {
+    right: 16px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    width: 54px;
+    height: 54px;
+  }
+}
