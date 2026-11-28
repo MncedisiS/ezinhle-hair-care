@@ -14,3 +14,10 @@ if (menuToggle && mainNav) {
     );
   });
 }
+
+// Automatically update copyright year
+const currentYear = document.querySelector("#current-year");
+
+if (currentYear) {
+  currentYear.textContent = new Date().getFullYear();
+}

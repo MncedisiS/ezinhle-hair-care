@@ -638,6 +638,7 @@ h2 {
 }
 
 
+
 /* =========================
    FOOTER
 ========================= */
@@ -647,6 +648,7 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   border-top: 1px solid var(--line);
   font-size: 13px;
 }
@@ -674,6 +676,15 @@ footer span {
   color: var(--sage);
 }
 
+/* Copyright */
+.copyright {
+  flex-basis: 100%;
+  width: 100%;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 15px 0 0;
+}
 
 /* =========================
    TABLET
@@ -694,8 +705,12 @@ footer span {
 
 @media (max-width: 800px) {
 
+  /* Mobile Navigation */
+
   .menu-toggle {
     display: flex;
+    position: relative;
+    z-index: 1001;
   }
 
   nav {
@@ -703,6 +718,7 @@ footer span {
     top: 78px;
     left: 0;
     right: 0;
+    z-index: 1000;
 
     display: none;
     flex-direction: column;
@@ -723,8 +739,7 @@ footer span {
     border-bottom: 1px solid var(--line);
   }
 
-
-  /* Hamburger → X */
+  /* Hamburger to X */
 
   .menu-toggle.active span:nth-child(1) {
     transform: translateY(7px) rotate(45deg);
@@ -738,40 +753,7 @@ footer span {
     transform: translateY(-7px) rotate(-45deg);
   }
 
-
-  .hero {
-    grid-template-columns: 1fr;
-    padding-top: 70px;
-  }
-
-  .hero-art {
-    min-height: 430px;
-  }
-
-  .feature-grid,
-  .product-status,
-  .story,
-  .benefit-list {
-    grid-template-columns: 1fr;
-  }
-
-  .product-gallery {
-    grid-template-columns: 1fr;
-    max-width: 420px;
-    gap: 18px;
-  }
-
-  .product-photo img {
-    height: 360px;
-  }
-
-  .story {
-    gap: 40px;
-  }
-
-  .benefit-list {
-    gap: 0;
-  }
+  /* Footer */
 
   footer {
     flex-direction: column;
@@ -784,6 +766,11 @@ footer span {
     gap: 15px;
   }
 
+  .copyright {
+    text-align: left;
+    margin-top: 0;
+  }
+
 }
 
 
@@ -793,66 +780,56 @@ footer span {
 
 @media (max-width: 520px) {
 
-  .site-header {
-    padding: 0 5vw;
-  }
-
-  .hero,
-  .intro,
-  .benefits,
-  .ingredients,
-  .story,
-  .launch,
-  .connect {
-    padding-left: 6vw;
-    padding-right: 6vw;
-  }
-
-  h1 {
-    font-size: clamp(54px, 16vw, 80px);
-  }
-
-  h2 {
-    font-size: clamp(40px, 12vw, 60px);
-  }
-
-  .hero-art {
-    min-height: 360px;
-  }
-
-  .hero-product-image {
-    width: min(100%, 360px);
-    max-height: 480px;
-    border-radius: 20px;
-  }
-
-  .product-gallery {
-    gap: 14px;
-  }
-
-  .product-photo img {
-    height: 300px;
-  }
-
-  .ingredient-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .feature-grid article {
-    padding: 25px 0;
-  }
-
-  .social-links {
-    flex-direction: column;
-  }
-
-  .social-link {
-    width: 100%;
-  }
-
   .footer-socials {
     flex-direction: column;
     gap: 10px;
   }
 
 }
+
+
+/* =========================
+   FLOATING WHATSAPP BUTTON
+========================= */
+
+.whatsapp-float {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 58px;
+  height: 58px;
+  background-color: #25D366;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.whatsapp-float svg {
+  width: 30px;
+  height: 30px;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.whatsapp-float:focus-visible {
+  outline: 3px solid var(--sage);
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .whatsapp-float {
+    width: 54px;
+    height: 54px;
+    right: 18px;
+    bottom: 18px;
+  }
+}
+
